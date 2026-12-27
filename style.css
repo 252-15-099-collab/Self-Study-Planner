@@ -1,0 +1,401 @@
+:root {
+    --cream: #fffaf5;
+    --pink: #f8dce4;
+    --rose: #c77d91;
+    --lavender: #e9e1fa;
+    --sage: #dcebdc;
+    --brown: #604b50;
+    --peach: #ffe8d6;
+}
+
+/* ===== GENERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 50px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--brown);
+
+    background:
+            radial-gradient(circle at 10% 15%, #f6cbd9 0%, transparent 28%),
+            radial-gradient(circle at 90% 80%, #ddd1f5 0%, transparent 30%),
+            radial-gradient(circle at 80% 10%, #fce7cc 0%, transparent 25%),
+            linear-gradient(135deg, #fff8f1, #fdf0f5);
+}
+
+/* ===== MAIN JOURNAL CARD ===== */
+.container {
+    position: relative;
+
+    width: 100%;
+    max-width: 850px;
+
+    padding: 45px;
+
+    background: rgba(255, 253, 250, 0.96);
+
+    border: 2px solid #f2dce3;
+    border-radius: 30px;
+
+    box-shadow:
+            0 20px 60px rgba(150, 100, 120, 0.15),
+            0 5px 15px rgba(150, 100, 120, 0.08);
+}
+
+/* Decorative top accent */
+.container::before {
+    content: "✿  ✦  ♡  ✦  ✿";
+    display: block;
+
+    text-align: center;
+    font-size: 23px;
+    letter-spacing: 12px;
+
+    color: #d49aad;
+    margin-bottom: 20px;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    text-align: center;
+
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 600;
+
+    color: #a65d78;
+
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+
+    font-size: 15px;
+    color: #9c8490;
+
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+/* ===== TASK INPUT CARD ===== */
+.task-input {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    padding: 25px;
+    margin-bottom: 25px;
+
+    background: linear-gradient(135deg, #fff0f4, #fff7ed);
+
+    border: 1px solid #f4d9e2;
+    border-radius: 20px;
+
+    box-shadow: 0 6px 18px rgba(180, 120, 140, 0.07);
+}
+
+.task-input::before {
+    content: "✎  Plan something lovely today";
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #a66e84;
+    margin-bottom: 5px;
+}
+
+.task-input label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #896978;
+}
+
+/* ===== INPUTS ===== */
+input {
+    width: 100%;
+
+    padding: 15px;
+
+    border: 1px solid #efd3dd;
+    border-radius: 13px;
+
+    background: white;
+    color: #604b50;
+
+    font-size: 15px;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #ce91aa;
+
+    box-shadow:
+            0 0 0 4px rgba(206, 145, 170, 0.15);
+}
+
+/* ===== BUTTONS ===== */
+button {
+    padding: 14px 18px;
+
+    border: none;
+    border-radius: 14px;
+
+    background: linear-gradient(135deg, #d99bad, #bf7894);
+
+    color: white;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 12px rgba(180, 110, 140, 0.16);
+
+    transition: 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 18px rgba(180, 110, 140, 0.25);
+
+    filter: brightness(1.04);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+button:focus-visible {
+    outline: 3px solid #79566c;
+    outline-offset: 3px;
+}
+
+/* ===== MENU ===== */
+.menu {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+/* Different pastel button colours */
+.menu button:nth-child(1) {
+    background: #b9a1d7;
+}
+
+.menu button:nth-child(2) {
+    background: #8eae98;
+}
+
+.menu button:nth-child(3) {
+    background: #d5a1b1;
+}
+
+.menu button:nth-child(4) {
+    background: #d49c80;
+}
+
+.menu button:nth-child(5) {
+    background: #b87982;
+}
+
+/* ===== TASK HEADING ===== */
+h2 {
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+    color: #a65d78;
+
+    margin-bottom: 20px;
+
+    padding-bottom: 12px;
+
+    border-bottom: 2px dashed #eac8d5;
+}
+
+h2::before {
+    content: "✿ ";
+    color: #d59bad;
+}
+
+/* ===== TASK LIST ===== */
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    padding: 20px;
+    margin-bottom: 15px;
+
+    background: linear-gradient(120deg, #fff6f8, #fffaf1);
+
+    border: 1px solid #f2dce3;
+    border-left: 6px solid #d7a0b3;
+
+    border-radius: 16px;
+
+    box-shadow: 0 5px 14px rgba(150, 100, 120, 0.06);
+
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 9px 20px rgba(150, 100, 120, 0.12);
+}
+
+/* ===== TASK NAME ===== */
+.task-name {
+    flex: 1;
+    min-width: 150px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    color: #68515a;
+    overflow-wrap: anywhere;
+}
+
+/* ===== STATUS BADGES ===== */
+.task-status {
+    text-align: right;
+
+    padding: 10px 14px;
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Pending */
+.pending {
+    background: #fff0d7;
+    color: #956222;
+}
+
+/* Overdue */
+.overdue {
+    background: #ffe0df;
+    color: #ad4c56;
+}
+
+/* Done */
+.done {
+    background: #e0efdf;
+    color: #497852;
+}
+
+/* Completed task */
+.completed {
+    text-decoration: line-through;
+    color: #a9a0a5;
+}
+
+/* ===== COUNTDOWN ===== */
+.time {
+    display: block;
+
+    margin-top: 7px;
+
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+/* ===== MESSAGE ===== */
+#message {
+    margin-top: 25px;
+    padding: 13px;
+
+    text-align: center;
+
+    background: #f9edf2;
+    border-radius: 12px;
+
+    color: #9c6f83;
+    font-size: 14px;
+}
+
+/* ===== GOODBYE SCREEN ===== */
+.goodbye {
+    text-align: center;
+}
+
+.goodbye p {
+    margin: 20px 0;
+    color: #947e89;
+}
+
+/* ===== HIDDEN ELEMENTS ===== */
+[hidden] {
+    display: none !important;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu button {
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+
+    .task-status {
+        text-align: left;
+    }
+
+    .container::before {
+        letter-spacing: 5px;
+    }
+}
+
+@media (max-width: 360px) {
+    .menu {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Self Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="planner">
+
+    <h1>📚 Self Study Planner</h1>
+    <p class="subtitle">Plan your studies and achieve your goals!</p>
+
+    <div class="task-input">
+        <input type="text" id="taskInput"
+               placeholder="Enter your study task">
+
+        <label for="dueDate">Due date and time</label>
+        <input type="datetime-local" id="dueDate">
+
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <div class="menu">
+        <button onclick="viewTasks()">View Tasks</button>
+        <button onclick="markDone()">Mark as Done</button>
+        <button onclick="markUndone()">Mark as Undone</button>
+        <button onclick="deleteTask()">Delete Task</button>
+        <button class="exit" onclick="exitPlanner()">Exit</button>
+    </div>
+
+    <h2>My Study Tasks</h2>
+
+    <ul id="taskList"></ul>
+
+    <p id="message" aria-live="polite"></p>
+
+</div>
+
+<div class="container goodbye" id="goodbye" hidden>
+    <h1>👋 See You Again!</h1>
+    <p>Keep learning and achieving your goals!</p>
+    <button onclick="openPlanner()">Open Planner</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
